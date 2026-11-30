@@ -1,0 +1,23 @@
+@media(max-width:1279px){
+    .navbar, .hero,.about ,.Education,.skills,.projects,.contact,footer{
+        display: none;
+    }
+    .msg-con{
+        display: block;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+}
+@keyframes float {
+    0%{
+        transform: translateY(5px);
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(5px);
+    }
+}
