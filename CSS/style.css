@@ -916,7 +916,7 @@ header {
 }
 .projects{
     padding-top: 20px;
-    height: 150vh;
+    height: 100vh;
     width: 100vw;
     background-color: #09090f;
     display: flex;
@@ -940,14 +940,51 @@ header {
     border: 1px solid #292938;
     border-radius: 25px;
     transition: all .5s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
 }
 .portfolio-card:hover{
     transition: all .5s ease-in-out;
     border: 1px solid rgb(210, 132, 16);
     transform: translateY(-5px);
 }
+.card-img{
+    height: 300px;
+    width: 350px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 25px;
+}
+.card-details{
+    color: #a1a1aa;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+}
+.card-details button {
+    border: none;
+    background-color: transparent;
+    border: 1px solid #8b5cf6;
+    height: 40px;
+    width: 200px;
+    border-radius: 50px;
+    color: #ffffff;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: .4s;
+}
+.card-details button:hover{
+    background-color: rgb(210, 132, 16);
+    transition: .4s;
+    color: black;
+}
+.card-details button a{
+    text-decoration: none;
+}
 .more-project{
-    margin-top: 20px;
+    margin-top: 10px;
     height: 115px;
     width: 1320px;
     background-color: #161622;
